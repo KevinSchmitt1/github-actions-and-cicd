@@ -5,3 +5,4 @@ pyarrow==23.0.1
 xgboost==3.2.0
 dvc==3.67.1
 scikit-learn==1.8.0
+pytest==7.4.0
